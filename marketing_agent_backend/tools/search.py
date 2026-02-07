@@ -1,11 +1,13 @@
 import os
 from typing import Literal
 
+from langchain_core.tools import tool
 from tavily import TavilyClient
 
 tavily_client = TavilyClient(api_key=os.environ.get("TAVILY_API_KEY", ""))
 
 
+@tool
 def internet_search(
     query: str,
     max_results: int = 5,
