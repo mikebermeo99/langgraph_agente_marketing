@@ -95,5 +95,5 @@ PLANNER_CONFIG = {
     "name": "planner",
     "description": "Campaign planning and strategy specialist. Creates comprehensive marketing plans, campaign timelines, budget allocation, content calendars, and channel mix strategies.",
     "system_prompt": PLANNER_SYSTEM_PROMPT,
-    "tools": [internet_search],
+    # "tools": [internet_search],
 }

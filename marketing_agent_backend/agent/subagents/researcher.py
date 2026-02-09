@@ -89,5 +89,5 @@ RESEARCHER_CONFIG = {
     "name": "researcher",
     "description": "Market research and competitive analysis specialist. Conducts market research, analyzes competitors, gathers audience insights, explores industry trends, and finds marketing best practices.",
     "system_prompt": RESEARCHER_SYSTEM_PROMPT,
-    "tools": [internet_search],
+    # "tools": [internet_search],
 }

@@ -103,5 +103,5 @@ SEO_SPECIALIST_CONFIG = {
     "name": "seo-specialist",
     "description": "Search engine optimization expert. Optimizes content for search engines, conducts keyword research, performs SEO audits, and provides technical SEO recommendations while maintaining quality and readability.",
     "system_prompt": SEO_SPECIALIST_SYSTEM_PROMPT,
-    "tools": [internet_search],
+    # "tools": [internet_search],
 }

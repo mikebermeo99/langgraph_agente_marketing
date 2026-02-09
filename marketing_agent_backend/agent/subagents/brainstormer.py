@@ -101,5 +101,5 @@ BRAINSTORMER_CONFIG = {
     "name": "brainstormer",
     "description": "Campaign ideation and creative concept specialist. Brainstorms campaign ideas, evaluates marketing approaches, develops messaging angles, and debates creative decisions before execution.",
     "system_prompt": BRAINSTORMER_SYSTEM_PROMPT,
-    "tools": [internet_search],
+    # "tools": [internet_search],
 }
